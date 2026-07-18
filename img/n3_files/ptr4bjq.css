@@ -1,0 +1,91 @@
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * breakers:
+ *   - http://typekit.com/eulas/00000000000000007735acd5
+ *   - http://typekit.com/eulas/00000000000000007735acd9
+ *   - http://typekit.com/eulas/00000000000000007735acdd
+ *   - http://typekit.com/eulas/00000000000000007735ace0
+ *   - http://typekit.com/eulas/00000000000000007735ace4
+ *   - http://typekit.com/eulas/00000000000000007735ace8
+ * familjen-grotesk:
+ *   - http://typekit.com/eulas/0000000000000000774d9932
+ *   - http://typekit.com/eulas/0000000000000000774efa1e
+ * kepler-std:
+ *   - http://typekit.com/eulas/00000000000000007735d6f1
+ * kepler-std-condensed-display:
+ *   - http://typekit.com/eulas/00000000000000007735d721
+ *
+ * © 2009-2025 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2025-06-23 02:01:35 UTC"}*/
+
+@import url("https://p.typekit.net/p.css?s=1&k=ptr4bjq&ht=tk&f=18061.9869.35211.35212.35213.35214.35215.35216.54632.54636&a=1988502&app=typekit&e=css");
+
+@font-face {
+font-family:"kepler-std-condensed-display";
+src:url("https://use.typekit.net/af/a695cd/00000000000000007735d721/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3") format("woff2"),url("https://use.typekit.net/af/a695cd/00000000000000007735d721/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3") format("woff"),url("https://use.typekit.net/af/a695cd/00000000000000007735d721/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"kepler-std";
+src:url("https://use.typekit.net/af/5c3d19/00000000000000007735d6f1/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff2"),url("https://use.typekit.net/af/5c3d19/00000000000000007735d6f1/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff"),url("https://use.typekit.net/af/5c3d19/00000000000000007735d6f1/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"breakers";
+src:url("https://use.typekit.net/af/c0bc88/00000000000000007735acd5/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n2&v=3") format("woff2"),url("https://use.typekit.net/af/c0bc88/00000000000000007735acd5/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n2&v=3") format("woff"),url("https://use.typekit.net/af/c0bc88/00000000000000007735acd5/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n2&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:200;font-stretch:normal;
+}
+
+@font-face {
+font-family:"breakers";
+src:url("https://use.typekit.net/af/cd3225/00000000000000007735acd9/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3") format("woff2"),url("https://use.typekit.net/af/cd3225/00000000000000007735acd9/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3") format("woff"),url("https://use.typekit.net/af/cd3225/00000000000000007735acd9/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"breakers";
+src:url("https://use.typekit.net/af/81d8a1/00000000000000007735acdd/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff2"),url("https://use.typekit.net/af/81d8a1/00000000000000007735acdd/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff"),url("https://use.typekit.net/af/81d8a1/00000000000000007735acdd/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"breakers";
+src:url("https://use.typekit.net/af/7fcb22/00000000000000007735ace0/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff2"),url("https://use.typekit.net/af/7fcb22/00000000000000007735ace0/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff"),url("https://use.typekit.net/af/7fcb22/00000000000000007735ace0/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"breakers";
+src:url("https://use.typekit.net/af/363a0d/00000000000000007735ace4/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3") format("woff2"),url("https://use.typekit.net/af/363a0d/00000000000000007735ace4/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3") format("woff"),url("https://use.typekit.net/af/363a0d/00000000000000007735ace4/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:800;font-stretch:normal;
+}
+
+@font-face {
+font-family:"breakers";
+src:url("https://use.typekit.net/af/2ef87e/00000000000000007735ace8/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n9&v=3") format("woff2"),url("https://use.typekit.net/af/2ef87e/00000000000000007735ace8/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n9&v=3") format("woff"),url("https://use.typekit.net/af/2ef87e/00000000000000007735ace8/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n9&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:900;font-stretch:normal;
+}
+
+@font-face {
+font-family:"familjen-grotesk";
+src:url("https://use.typekit.net/af/b17763/0000000000000000774d9932/31/l?subset_id=2&fvd=n5&v=3") format("woff2"),url("https://use.typekit.net/af/b17763/0000000000000000774d9932/31/d?subset_id=2&fvd=n5&v=3") format("woff"),url("https://use.typekit.net/af/b17763/0000000000000000774d9932/31/a?subset_id=2&fvd=n5&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:500;font-stretch:normal;
+}
+
+@font-face {
+font-family:"familjen-grotesk";
+src:url("https://use.typekit.net/af/e43526/0000000000000000774efa1e/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff2"),url("https://use.typekit.net/af/e43526/0000000000000000774efa1e/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff"),url("https://use.typekit.net/af/e43526/0000000000000000774efa1e/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+.tk-kepler-std-condensed-display { font-family: "kepler-std-condensed-display",serif; }
+.tk-kepler-std { font-family: "kepler-std",serif; }
+.tk-breakers { font-family: "breakers",sans-serif; }
+.tk-familjen-grotesk { font-family: "familjen-grotesk",sans-serif; }
